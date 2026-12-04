@@ -42,6 +42,7 @@
                 <button id="btn-projects" onclick="switchTab('projects')" class="nav-btn px-4 py-2 rounded-md uppercase font-bold tracking-wider text-slate-400 hover:text-white hover:bg-slate-800">Projects</button>
                 <button id="btn-careers" onclick="switchTab('careers')" class="nav-btn px-4 py-2 rounded-md uppercase font-bold tracking-wider text-slate-400 hover:text-white hover:bg-slate-800">Careers</button>
                 <button id="btn-inquiry" onclick="switchTab('inquiry')" class="nav-btn px-4 py-2 rounded-md uppercase font-bold tracking-wider text-slate-400 hover:text-white hover:bg-slate-800">Inquiry</button>
+                <button id="btn-privacy" onclick="switchTab('privacy')" class="nav-btn px-4 py-2 rounded-md uppercase font-bold tracking-wider text-slate-400 hover:text-white hover:bg-slate-800">Privacy</button>
             </div>
         </div>
     </nav>
@@ -207,7 +208,23 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- NEW: Application Card with Actual Link -->
+                <div class="project-card bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between group hover:border-purple-500/30 transition-colors" data-category="application">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-[10px] font-mono bg-slate-800 border border-slate-700 px-2 py-0.5 rounded-sm uppercase tracking-wider text-slate-400">application</span>
+                            <i class="fa-solid fa-shield-halved text-amber-400 group-hover:text-amber-300 transition-colors"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Rakshak Enterprise Security Patrol Suite</h3>
+                        <p class="text-xs font-sans text-slate-400 leading-relaxed">GPS-geofenced QR checkpoint verification, offline patrol synchronization, and multi-photo incident dispatch platform for industrial facilities.</p>
+                    </div>
+                    <div class="bg-slate-950 px-6 py-3 border-t border-slate-800/60 font-mono text-[11px] text-slate-500 flex justify-between items-center">
+                        <span>Compliance & Data Policy:</span>
+                        <button onclick="switchTab('privacy')" class="text-amber-400 hover:text-amber-300 font-bold flex items-center gap-1.5 transition-colors">
+                            View Privacy Policy <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
                 <div class="project-card bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between group hover:border-purple-500/30 transition-colors" data-category="application">
                     <div class="p-6">
                         <div class="flex items-center justify-between mb-4">
@@ -391,12 +408,91 @@
             </div>
         </div>
 
+        <!-- Privacy Policy & Google Play Data Safety / Account Deletion Section -->
+        <div id="view-privacy" class="tab-content max-w-4xl mx-auto space-y-8">
+            <div class="border-l-4 border-amber-500 pl-4">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-amber-500">Google Play Compliance &amp; Data Governance</h2>
+                <p class="text-2xl font-black text-white uppercase tracking-tight">Rakshak Mobile Apps — Privacy Policy &amp; Data Deletion</p>
+                <p class="text-xs font-mono text-slate-400 mt-1">Effective Date: December 4, 2026 &bull; Developer: Spandan IT Peripherals</p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-6 sm:p-8 rounded-xl space-y-6 text-xs text-slate-300 leading-relaxed font-sans">
+                <div>
+                    <h3 class="text-sm font-mono font-bold text-white uppercase tracking-wider mb-2">1. Covered Applications</h3>
+                    <p>This Privacy Policy governs the collection, processing, and protection of data across enterprise security applications published by <strong>Spandan IT Peripherals</strong> on Google Play:</p>
+                    <ul class="list-disc pl-5 mt-2 space-y-1 text-slate-400">
+                        <li><strong>Rakshak Patrol</strong> (<code class="text-amber-400">com.rakshak.patrol</code>) — Security guard patrol execution, shift check-in, and route auditing app.</li>
+                        <li><strong>Rakshak Field</strong> (<code class="text-amber-400">com.rakshak.field</code>) — Field security officer QR checkpoint scanning and multi-photo incident reporting app.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-mono font-bold text-white uppercase tracking-wider mb-2">2. Data We Collect &amp; Purpose of Use</h3>
+                    <ul class="space-y-2.5 text-slate-400">
+                        <li><strong class="text-white">Account &amp; Identity Information:</strong> Guard full name, employee/badge ID, phone number, and organization tenant code used solely to authenticate authorized personnel and assign patrol shifts.</li>
+                        <li><strong class="text-white">Precise Location (GPS):</strong> Collected exclusively while an active patrol scan or incident report is submitted to verify checkpoint geofence compliance and prevent spoofing. Location is never sold or used for advertising.</li>
+                        <li><strong class="text-white">Camera &amp; Photos:</strong> Used to scan facility QR checkpoints, capture guard shift verification selfies, and attach visual evidence to security/safety incident reports.</li>
+                        <li><strong class="text-white">Device &amp; Diagnostic Logs:</strong> App version, offline sync queue status, and crash diagnostics to ensure reliable delivery in low-connectivity industrial zones.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-mono font-bold text-white uppercase tracking-wider mb-2">3. Security, Encryption &amp; Data Sharing</h3>
+                    <p class="text-slate-400">All data transmitted between Rakshak mobile apps and our cloud infrastructure is encrypted in transit using <strong>HTTPS / TLS 1.3</strong>. Data is accessible only to authorized administrators of the employer organization that provisioned the guard account. Spandan IT Peripherals does <strong>not</strong> sell, rent, or share user data with third-party advertisers or data brokers.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-mono font-bold text-white uppercase tracking-wider mb-2">4. Data Retention &amp; Account Deletion Policy</h3>
+                    <p class="text-slate-400">Patrol logs and incident records are retained according to the contracting enterprise's audit policy. Authorized users or facility administrators may request permanent deletion of their guard profile and personal identifiers at any time via their organization admin or by submitting the verified deletion request form below (processed within 7 business days).</p>
+                </div>
+            </div>
+
+            <!-- Google Play Required Web Account / Data Deletion Request Form -->
+            <div class="bg-slate-900 border border-slate-800 p-6 sm:p-8 rounded-xl shadow-xl">
+                <h3 class="font-mono text-sm font-bold uppercase tracking-wider text-white mb-2">Request Account or Personal Data Deletion</h3>
+                <p class="text-xs text-slate-400 mb-5">Submit this form to request removal of your Rakshak Patrol / Rakshak Field user profile and associated personal data, or email <span class="text-amber-400 font-mono">spandanitperipherals@gmail.com</span>.</p>
+
+                <form action="https://formspree.io/f/xzdqvwvw" method="POST" class="space-y-4">
+                    <input type="hidden" name="request_type" value="RAKSHAK_DATA_DELETION_REQUEST" />
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[10px] font-mono tracking-widest text-slate-400 uppercase mb-1.5">Registered Full Name *</label>
+                            <input type="text" name="full_name" required class="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-xs font-mono text-white focus:outline-hidden focus:border-amber-500" />
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-mono tracking-widest text-slate-400 uppercase mb-1.5">Registered Phone or Email *</label>
+                            <input type="text" name="contact" required class="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-xs font-mono text-white focus:outline-hidden focus:border-amber-500" />
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[10px] font-mono tracking-widest text-slate-400 uppercase mb-1.5">Application *</label>
+                            <select name="app_package" required class="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-xs font-mono text-slate-300 focus:outline-hidden focus:border-amber-500">
+                                <option value="com.rakshak.patrol">Rakshak Patrol (com.rakshak.patrol)</option>
+                                <option value="com.rakshak.field">Rakshak Field (com.rakshak.field)</option>
+                                <option value="both">Both Applications</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-mono tracking-widest text-slate-400 uppercase mb-1.5">Organization / Plant Name *</label>
+                            <input type="text" name="organization" required class="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-xs font-mono text-white focus:outline-hidden focus:border-amber-500" />
+                        </div>
+                    </div>
+                    <button type="submit" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono font-bold text-xs uppercase tracking-widest px-6 py-3 rounded-lg transition-all">
+                        Submit Deletion Request
+                    </button>
+                </form>
+            </div>
+        </div>
+
     </main>
 
     <footer class="border-t border-slate-800 bg-slate-950 py-6 text-center font-mono text-[10px] text-slate-500 tracking-wider">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
             <p>&copy; 2026 SPANDAN IT PERIPHERALS. SECURITY AND NETWORK TOPOLOGIES SYSTEM.</p>
-            <div class="flex space-x-4 text-slate-400">
+            <div class="flex flex-wrap items-center justify-center space-x-4 text-slate-400">
+                <button onclick="switchTab('privacy')" class="hover:text-amber-400 underline cursor-pointer">Privacy Policy</button>
+                <span>|</span>
                 <span>UDYAM-GJ-10-0069615</span>
                 <span>|</span>
                 <span>GSTIN: 24DPJPM5684F1ZK</span>
@@ -406,30 +502,31 @@
 
     <script>
         function switchTab(tabId) {
-            // Hide all tab views
             const contents = document.querySelectorAll('.tab-content');
             contents.forEach(content => content.classList.remove('active'));
             
-            // Show target view
-            document.getElementById('view-' + tabId).classList.add('active');
+            const targetView = document.getElementById('view-' + tabId);
+            if (targetView) targetView.classList.add('active');
             
-            // Reset navigation links styling matrix
             const buttons = document.querySelectorAll('.nav-btn');
             buttons.forEach(btn => {
                 btn.classList.remove('bg-amber-500', 'text-slate-950', 'shadow-lg', 'shadow-amber-500/10');
                 btn.classList.add('text-slate-400', 'hover:text-white', 'hover:bg-slate-800');
             });
             
-            // Set targeted button active parameters
             const targetBtn = document.getElementById('btn-' + tabId);
-            targetBtn.classList.remove('text-slate-400', 'hover:text-white', 'hover:bg-slate-800');
-            targetBtn.classList.add('bg-amber-500', 'text-slate-950', 'shadow-lg', 'shadow-amber-500/10');
+            if (targetBtn) {
+                targetBtn.classList.remove('text-slate-400', 'hover:text-white', 'hover:bg-slate-800');
+                targetBtn.classList.add('bg-amber-500', 'text-slate-950', 'shadow-lg', 'shadow-amber-500/10');
+            }
             
-            window.scrollTo(0,0);
+            if (history.replaceState) {
+                history.replaceState(null, '', '#' + tabId);
+            }
+            window.scrollTo(0, 0);
         }
 
         function filterGallery(category) {
-            // Toggle active filter button indicators
             const buttons = document.querySelectorAll('.filter-btn');
             buttons.forEach(btn => {
                 if(btn.innerText.toLowerCase() === category) {
@@ -439,7 +536,6 @@
                 }
             });
 
-            // Handle card layouts visibility filter properties
             const cards = document.querySelectorAll('.project-card');
             cards.forEach(card => {
                 if (category === 'all' || card.getAttribute('data-category') === category) {
@@ -449,6 +545,14 @@
                 }
             });
         }
+
+        // Open #privacy directly when visited from Google Play Store Privacy Policy / Delete Account URL
+        window.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash.replace('#', '');
+            if (hash && document.getElementById('view-' + hash)) {
+                switchTab(hash);
+            }
+        });
     </script>
 </body>
 </html>
